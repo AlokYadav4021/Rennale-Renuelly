@@ -11,7 +11,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #354832b2;
+  background-color: #354832;
 }
 
 header h1 {
@@ -40,9 +40,9 @@ nav ul li {
   list-style: none;
 }
 
-nav ul li:hover{
-    font-size: 1.6vh;
-    font-weight: 600;
+nav ul li:hover {
+  font-size: 1.6vh;
+  font-weight: 600;
 }
 
 nav ul li a {
@@ -52,13 +52,13 @@ nav ul li a {
 }
 
 main {
-  height: 600vh;
-  width: 100px;
+  height: auto;
+  width: 100%;
 }
 
 main .hero {
   height: 90vh;
-  width: 100vw;
+  width: 100%;
   background-image: url(./firstbackground.png);
   background-size: 100% 90vh;
   display: flex;
@@ -93,5 +93,277 @@ main .hero {
   border: 1px solid #deb589;
   background-color: #deb589;
   font-size: 1.8vh;
-  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  box-shadow:
+    rgba(0, 0, 0, 0.09) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px,
+    rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px,
+    rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+
+.scroll1 {
+  height: 100vh;
+  width: 100%;
+  background-image: url(./seconback.png);
+  background-size: 100% 100vh;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.scroll1 .scrol1top {
+  height: 45vh;
+  width: 70vw;
+  background-image: url(./wmremove-transformed.png);
+  background-size: 100% 45vh;
+  box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+  border-radius: 30px;
+  position: absolute;
+  top: 15vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.first {
+  width: 12vw;
+  height: 25vh;
+  display: flex;
+  color: white;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.first i {
+  font-size: 50px;
+}
+
+.first h4 {
+  font-size: 3vh;
+  font-weight: 400;
+}
+.first p {
+  font-size: 8px;
+}
+
+.lastscroll {
+  height: 70vh;
+  width: 100%;
+  background-color: #153726;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.lastscroll .sc1bottom6 {
+  height: 80vh;
+  width: 70vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: -27vh;
+}
+
+.lastscroll .sc1bottom6 .lasttop {
+  height: 35vh;
+  width: 70vw;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+.lasttop .firstline:nth-child(1) {
+  background-image: linear-gradient(to top left, #4f7144, #99b87c);
+  width: 18vw;
+  height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  /* background-color: red; */
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+
+.lasttop .firstline:nth-child(1) > i {
+  font-size: 8vh;
+  height: 70px;
+  width: 70px;
+  color: white;
+  background-color: #5b7b49;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+}
+
+.lasttop .firstline:nth-child(1) > h5 {
+  font-size: 2vh;
+  font-weight: 600;
+}
+
+.lasttop .firstline:nth-child(1) > p {
+  font-size: 10px;
+  width: 15vw;
+}
+
+.lasttop .firstline:nth-child(2) {
+  background-color: #694331;
+  width: 18vw;
+  height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  /* background-color: red; */
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+
+.lasttop .firstline:nth-child(2) > i {
+  font-size: 8vh;
+  height: 70px;
+  width: 70px;
+  color: white;
+  background-color: #5b7b49;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+}
+
+.lasttop .firstline:nth-child(2) > h5 {
+  font-size: 2vh;
+  font-weight: 400;
+}
+
+.lasttop .firstline:nth-child(2) > p {
+  font-size: 10px;
+  width: 15vw;
+}
+
+.lasttop .firstline:nth-child(3) {
+  background-image: linear-gradient(to top left, #b68766, #61432d);
+  width: 18vw;
+  height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  /* background-color: red; */
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+
+.lasttop .firstline:nth-child(3) > i {
+  font-size: 8vh;
+  height: 70px;
+  width: 70px;
+  color: white;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+}
+
+.lasttop .firstline:nth-child(3) > h5 {
+  font-size: 2vh;
+  font-weight: 400;
+}
+
+.lasttop .firstline:nth-child(3) > p {
+  font-size: 10px;
+  width: 15vw;
+}
+
+.lastscroll .sc1bottom6 .lastbottom {
+  height: 35vh;
+  width: 70vw;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+.lastbottom > :nth-child(1) {
+  width: 18vw;
+  height: 35vh;
+  background-image: url("./sunruse.jpg");
+  background-size: 100% 35vh;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.lastbottom > :nth-child(2) {
+   background-color: #462b20;
+  width: 18vw;
+  height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.lastbottom > :nth-child(2) i{
+  font-size: 8vh;
+  height: 70px;
+  width: 70px;
+  color: white;
+  background-color: #4f494b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+}
+.lastbottom > :nth-child(3) {
+  width: 18vw;
+  height: 35vh;
+  background-color: #b59679;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.lastbottom > :nth-child(3) i {
+  font-size: 8vh;
+  height: 70px;
+  width: 70px;
+  color: white;
+  background-color: #4f494b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+}
+
+
+.sc1bottom6 .lastbottom .secondline h5 {
+  font-size: 2vh;
+  font-weight: 600;
+}
+
+.sc1bottom6 .lastbottom .secondline p {
+  font-size: 10px;
+  width: 15vw;
+}
+
+footer{
+  height: 5vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
 }
