@@ -17,4 +17,29 @@ main .hero {
     height: 100vh;
     background-size: 100% 100vh;
 }
+
+
+.scroll1 {
+    height: 110vh;
+}
+
+.scroll1 .scrol1top {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-size: 100% 80vh;
+}
+.first {
+    width: 27vw;
+    
+    
+}
+
+.first h4 {
+    /* width: 50vh; */
+    font-size: 3vh;
+    font-weight: 400;
+}
 }
