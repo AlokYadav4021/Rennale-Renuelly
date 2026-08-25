@@ -41,7 +41,7 @@ nav ul li {
 }
 
 nav ul li:hover {
-  font-size: 1.6vh;
+  font-size: 1.6vh; 
   font-weight: 600;
 }
 
@@ -161,37 +161,48 @@ main .hero {
 .lastscroll .sc1bottom6 {
   height: 80vh;
   width: 70vw;
-  display: flex;
+  /* display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
   position: absolute;
-  top: -27vh;
+  top: -27vh; */
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 4vh;
+  position: absolute;
+  top:-27vh ;
 }
 
-.lastscroll .sc1bottom6 .lasttop {
-  height: 35vh;
-  width: 70vw;
+.box{
+  width: 18vw;
+  height: 35vh; 
   display: flex;
-  justify-content: space-between;
-  color: white;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: red;
 }
 
-.lasttop .firstline:nth-child(1) {
+.box:nth-child(1) {
   background-image: linear-gradient(to top left, #4f7144, #99b87c);
   width: 18vw;
   height: 35vh;
   display: flex;
   flex-direction: column;
   justify-content: space-around;
+  color: white;
   align-items: center;
-  /* background-color: red; */
+ /* background-color: red;  */
   border-radius: 15px;
   box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
 }
 
-.lasttop .firstline:nth-child(1) > i {
-  font-size: 8vh;
+.box:nth-child(1) > i {
+  background-color: #5b7b49;;
+}
+.box i{
+   font-size: 8vh;
   height: 70px;
   width: 70px;
   color: white;
@@ -203,18 +214,19 @@ main .hero {
   box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
 }
 
-.lasttop .firstline:nth-child(1) > h5 {
-  font-size: 2vh;
+.box h5 {
+  font-size: 2.5vh;
   font-weight: 600;
 }
 
-.lasttop .firstline:nth-child(1) > p {
+.box  p {
   font-size: 10px;
   width: 15vw;
 }
 
-.lasttop .firstline:nth-child(2) {
+.box:nth-child(2) {
   background-color: #694331;
+  color:white;
   width: 18vw;
   height: 35vh;
   display: flex;
@@ -226,74 +238,31 @@ main .hero {
   box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
 }
 
-.lasttop .firstline:nth-child(2) > i {
-  font-size: 8vh;
-  height: 70px;
-  width: 70px;
-  color: white;
-  background-color: #5b7b49;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
-}
-
-.lasttop .firstline:nth-child(2) > h5 {
-  font-size: 2vh;
-  font-weight: 400;
-}
-
-.lasttop .firstline:nth-child(2) > p {
-  font-size: 10px;
-  width: 15vw;
-}
-
-.lasttop .firstline:nth-child(3) {
-  background-image: linear-gradient(to top left, #b68766, #61432d);
-  width: 18vw;
-  height: 35vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  align-items: center;
-  /* background-color: red; */
-  border-radius: 15px;
-  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
-}
-
-.lasttop .firstline:nth-child(3) > i {
-  font-size: 8vh;
-  height: 70px;
-  width: 70px;
-  color: white;
+.box:nth-child(2) > i{
+  /* background-color: #5b7b49; */
   background-color: black;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
 }
 
-.lasttop .firstline:nth-child(3) > h5 {
-  font-size: 2vh;
-  font-weight: 400;
-}
 
-.lasttop .firstline:nth-child(3) > p {
-  font-size: 10px;
-  width: 15vw;
-}
-
-.lastscroll .sc1bottom6 .lastbottom {
+.box:nth-child(3) {
+  background-image: linear-gradient(to top left, #b68766, #61432d);
+  color:white;
+  width: 18vw;
   height: 35vh;
-  width: 70vw;
   display: flex;
-  justify-content: space-between;
-  color: white;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  /* background-color: red;  */
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
 }
 
-.lastbottom > :nth-child(1) {
+.box:nth-child(3) > i {
+  background-color: transparent ;
+}
+
+.box:nth-child(4) {
   width: 18vw;
   height: 35vh;
   background-image: url("./sunruse.jpg");
@@ -301,8 +270,10 @@ main .hero {
   border-radius: 15px;
   box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
 }
-.lastbottom > :nth-child(2) {
+
+.box:nth-child(5) {
    background-color: #462b20;
+   color:white;
   width: 18vw;
   height: 35vh;
   display: flex;
@@ -312,22 +283,17 @@ main .hero {
   border-radius: 15px;
   box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
 }
-.lastbottom > :nth-child(2) i{
-  font-size: 8vh;
-  height: 70px;
-  width: 70px;
-  color: white;
-  background-color: #4f494b;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+
+.box:nth-child(5) > i{
+  background-color: #694331;
 }
-.lastbottom > :nth-child(3) {
+
+
+.box:nth-child(6) {
   width: 18vw;
   height: 35vh;
   background-color: #b59679;
+  color:white;
   display: flex;
   flex-direction: column;
   justify-content: space-around;
@@ -335,28 +301,10 @@ main .hero {
   border-radius: 15px;
   box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
 }
-.lastbottom > :nth-child(3) i {
-  font-size: 8vh;
-  height: 70px;
-  width: 70px;
-  color: white;
-  background-color: #4f494b;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
-}
 
-
-.sc1bottom6 .lastbottom .secondline h5 {
-  font-size: 2vh;
-  font-weight: 600;
-}
-
-.sc1bottom6 .lastbottom .secondline p {
-  font-size: 10px;
-  width: 15vw;
+.box:nth-child(6) > i{
+  background-color: transparent;
+  color: #694331;
 }
 
 footer{
