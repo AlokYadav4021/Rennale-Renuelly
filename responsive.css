@@ -1,45 +1,80 @@
-@media (max-width:850px){
-
-    .hero .hero_detail {
+@media (max-width: 850px) {
+  .hero .hero_detail {
     height: 46vh;
+  }
+  .hero .hero_detail p {
+    width: 40vw;
+  }
 
-}
-    .hero .hero_detail p {
-  width: 40vw;
-  
-}
+  .hero .hero_detail button {
+    width: 24vw;
+  }
 
-.hero .hero_detail button {
-    width: 24vw
-}
-
-main .hero {
+  main .hero {
     height: 100vh;
     background-size: 100% 100vh;
-}
+  }
 
+  .scroll1 {
+    height: 150vh;
+    background-size: 100% 150vh;
+  }
 
-.scroll1 {
+  .scroll1 .scrol1top {
     height: 110vh;
-}
-
-.scroll1 .scrol1top {
-    height: 80vh;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
-    background-size: 100% 80vh;
-}
-.first {
-    width: 27vw;
-    
-    
-}
+    background-size: 100% 110vh;
+  }
+  .first {
+    width: 35vw;
+  }
 
-.first h4 {
+  .first i {
+    font-size: 105px;
+  }
+
+  .first p {
+    font-size: 16px;
+  }
+  .first h4 {
     /* width: 50vh; */
     font-size: 3vh;
     font-weight: 400;
+  }
+
+  .lastscroll .sc1bottom6 {
+    height: 80vh;
+    width: 70vw;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: auto;
+    gap: 4vh;
+    position: absolute;
+    top: -21vh;
+  }
+
+  .lastscroll {
+    height: 226vh;
+  }
+
+  .sc1bottom6 .box {
+    width: 50vw;
+  }
+
+  .box i {
+    font-size: 7vh;
+    height: 130px;
+    width: 130px;
+  }
+
+  .box p {
+    font-size: 20px;
+    width: 38vw;
+}
+footer{
+    font-size: 20px;
 }
 }

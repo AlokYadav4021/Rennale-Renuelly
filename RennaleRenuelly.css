@@ -112,10 +112,10 @@ main .hero {
 }
 
 .scroll1 .scrol1top {
-  height: 45vh;
-  width: 70vw;
+  height: 60vh;
+  width: 85vw;
   background-image: url(./wmremove-transformed.png);
-  background-size: 100% 45vh;
+  background-size: 100% 60vh;
   box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
   border-radius: 30px;
   position: absolute;
@@ -127,8 +127,8 @@ main .hero {
 }
 
 .first {
-  width: 12vw;
-  height: 25vh;
+  width: 15vw;
+  height: 40vh;
   display: flex;
   color: white;
   flex-direction: column;
@@ -137,7 +137,8 @@ main .hero {
 }
 
 .first i {
-  font-size: 50px;
+  font-size: 70px;
+  width: 25vh;
 }
 
 .first h4 {
@@ -145,7 +146,8 @@ main .hero {
   font-weight: 400;
 }
 .first p {
-  font-size: 8px;
+  font-size: 11px;
+  word-wrap: break-word;
 }
 
 .lastscroll {
@@ -171,7 +173,7 @@ main .hero {
   grid-template-columns: auto auto auto;
   gap: 4vh;
   position: absolute;
-  top:-27vh ;
+  top:-20vh ;
 }
 
 .box{
